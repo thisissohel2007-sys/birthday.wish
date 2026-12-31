@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffeaf3">
+<title>Happy Birthday Pooja 💗</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:'Trebuchet MS',Arial,sans-serif;
+ color:#80516e;
+ background:linear-gradient(135deg,#ffe5f0,#eee7ff,#fff4e7);
+ text-align:center;
+}
+section{
+ width:92%;max-width:520px;
+ margin:22px auto;padding:28px 20px;
+ border-radius:25px;
+ background:#ffffffd9;
+ box-shadow:0 10px 35px #ad7eaa25;
+}
+.hero{
+ min-height:90vh;display:flex;
+ flex-direction:column;justify-content:center;
+ align-items:center;
+}
+h1{font-size:clamp(36px,10vw,52px);color:#c45e91}
+h2{color:#b75f8c}
+p{line-height:1.8}
+.eyebrow{font-size:11px;letter-spacing:3px;color:#bd80a4}
+.cake{font-size:95px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.btn{
+ background:linear-gradient(120deg,#ee91b8,#b99bea);
+ color:white;border:0;border-radius:30px;
+ padding:14px 23px;margin:10px;cursor:pointer;
+ font-size:15px;box-shadow:0 5px 15px #bd91b744;
+}
+.hidden{display:none!important}
+.letter{
+ background:#fff2f7;border:1px dashed #e8a3c2;
+ border-radius:20px;padding:20px;text-align:left;
+}
+.letter p{white-space:pre-line}
+.gallery{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;margin-top:20px;
+}
+.photo{
+ background:#ffe8f1;border:5px solid white;
+ border-radius:15px;overflow:hidden;
+}
+.photo img{width:100%;height:145px;object-fit:cover;display:block}
+.photo p{font-size:12px;margin:7px}
+.music{background:#f5efff;padding:18px;border-radius:18px}
+audio{width:100%;margin-top:10px}
+.secret{
+ background:linear-gradient(135deg,#fff0f6,#eee8ff);
+ padding:20px;border-radius:20px;margin-top:18px;
+}
+.falling{
+ position:fixed;top:-30px;pointer-events:none;
+ z-index:10;animation:fall 5s linear forwards;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(360deg);opacity:0}
+}
+#tapMessage{transition:opacity .2s;min-height:55px}
+footer{padding:25px;font-size:12px;color:#a77a99}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<section class="hero">
+ <div class="eyebrow">A LITTLE SURPRISE FOR SOMEONE SPECIAL</div>
+ <div style="font-size:30px">✨ 🎀 🌷</div>
+ <h1>Happy Birthday<br>POOJA!</h1>
+ <p>Today deserves extra happiness,<br>extra magic and lots of smiles. 💗</p>
+ <div class="cake">🎂</div>
+ <h3>Ready for your surprise?</h3>
+ <button class="btn" onclick="openSurprise()">Open Your Surprise ♡</button>
+ <p>Made especially for you ✨</p>
+</section>
+
+<!-- MUSIC -->
+<section id="music">
+ <div class="eyebrow">A LITTLE MELODY</div>
+ <h2>Music for your day 🎵</h2>
+ <div class="music">
+  <div style="font-size:40px">🎧</div>
+  <p>A little tune to make your day sweeter.</p>
+  <audio controls loop>
+   <source src="music.mp3" type="audio/mpeg">
+  </audio>
+  <small>Add your own music.mp3 file to the repository.</small>
+ </div>
+</section>
+
+<!-- CAKE -->
+<section id="celebrate">
+ <div class="eyebrow">LET'S CELEBRATE</div>
+ <h2>Make a wish, Pooja! 🌷</h2>
+ <div class="cake" id="cake">🎂</div>
+ <p>May this year bring you beautiful moments and wonderful achievements.</p>
+ <button class="btn" onclick="celebrate()">Celebrate! 🎉</button>
+</section>
+
+<!-- PHOTOS -->
+<section id="memories">
+ <div class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</div>
+ <h2>Our Memory Lane 📸</h2>
+ <p>Every picture has a story worth remembering.</p>
+ <div class="gallery">
+  <div class="photo">
+   <img src="photo1.jpg" alt="Memory one">
+   <p>Beautiful moments ♡</p>
+  </div>
+  <div class="photo">
+   <img src="photo2.jpg" alt="Memory two">
+   <p>Little memories ✨</p>
+  </div>
+  <div class="photo">
+   <img src="photo3.jpg" alt="Memory three">
+   <p>Unforgettable days 🌷</p>
+  </div>
+  <div class="photo">
+   <img src="photo4.jpg" alt="Memory four">
+   <p>More to come 💗</p>
+  </div>
+ </div>
+</section>
+
+<!-- PERSONAL LETTER -->
+<section id="letter">
+ <div class="eyebrow">WORDS FROM THE HEART</div>
+ <h2>Dear Pooja, 💌</h2>
+ <div class="letter">
+  <p>Hey Pooja! 💗
+
+First of all, a very, very Happy Birthday!
+
+Some people make ordinary days more memorable simply by being part of them. And I'm genuinely glad our paths crossed.
+
+I hope this year brings you happiness, peace, exciting opportunities and achievements that make you proud of yourself.
+
+Never underestimate how far you can go. Keep learning, keep growing, keep smiling and never lose the wonderful things that make you YOU.
+
+Thank you for the laughs, conversations, memories and all those little moments.
+
+May this new chapter be one of your most beautiful chapters yet.
+
+Wishing you a lifetime of happiness and countless reasons to celebrate!
+
+Happy Birthday once again! 🎀</p>
+  <h3 style="text-align:right;color:#bd6996">Your friend ♡</h3>
+ </div>
+</section>
+
+<!-- TAP FOR MESSAGES -->
+<section id="littleMessages">
+ <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+ <h2>Just one more thing... 💗</h2>
+ <p>Every tap has a little message waiting!</p>
+ <div style="background:#fff0f6;padding:25px 12px;border-radius:20px">
+  <div id="tapEmoji" style="font-size:45px">🎀</div>
+  <h3 id="tapMessage">Pooja, tap below! ♡</h3>
+  <button class="btn" onclick="nextMessage()">Tap here! 💌</button>
+  <p id="tapCount" style="font-size:12px">A little surprise is waiting...</p>
+ </div>
+</section>
+
+<!-- HIDDEN SURPRISE -->
+<section id="secret">
+ <div class="eyebrow">ONE LAST LITTLE THING...</div>
+ <h2>There's something hidden here 🤫</h2>
+ <p>Before you leave, one more surprise is waiting.</p>
+ <button class="btn" onclick="revealSecret()">Unlock your secret message 🔐</button>
+ <div id="secretMessage" class="secret hidden">
+  <div style="font-size:45px">💗🌷✨</div>
+  <h2>One thing to remember!</h2>
+  <p>No matter how many chapters life brings, always find reasons to believe in yourself, celebrate your progress and smile at the little things.
+
+Here's to more laughter, more memories and many more birthdays!
+
+Stay awesome, Pooja! 🎀</p>
+ </div>
+</section>
+
+<footer>
+ Made with lots of wishes for Pooja ♡<br><br>
+ A little digital gift, just for you.
+</footer>
+
+<script>
+function openSurprise(){
+ document.getElementById("music").scrollIntoView({behavior:"smooth"});
+ celebrationEffects();
+}
+
+function celebrationEffects(){
+ const emojis=["💗","🌸","🎀","✨","💕","🎉","🌷"];
+ for(let i=0;i<30;i++){
+  const item=document.createElement("div");
+  item.className="falling";
+  item.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+  item.style.left=Math.random()*100+"vw";
+  item.style.animationDelay=Math.random()*1.5+"s";
+  item.style.fontSize=(16+Math.random()*20)+"px";
+  document.body.appendChild(item);
+  setTimeout(()=>item.remove(),6000);
+ }
+}
+
+function celebrate(){
+ celebrationEffects();
+ const cake=document.getElementById("cake");
+ cake.textContent="🎂✨🎂";
+ setTimeout(()=>cake.textContent="🎂",2000);
+}
+
+const messages=[
+ ["💗","You're genuinely one of a kind!"],
+ ["🌷","Never stop believing in yourself."],
+ ["✨","You deserve beautiful things."],
+ ["🎀","Keep that beautiful smile alive!"],
+ ["🦋","Your dreams are worth chasing."],
+ ["💕","I'm glad we became friends."],
+ ["🌸","May happiness always find you."],
+ ["🥹","Some friendships become beautiful memories."],
+ ["⭐","Never forget how special your journey is."],
+ ["🎂","And finally... HAPPY BIRTHDAY POOJA!"]
+];
+
+let messageIndex=0;
+
+function nextMessage(){
+ const m=messages[messageIndex];
+ const box=document.getElementById("tapMessage");
+ box.style.opacity="0";
+ setTimeout(()=>{
+  document.getElementById("tapEmoji").textContent=m[0];
+  box.textContent=m[1];
+  box.style.opacity="1";
+ },180);
+ messageIndex++;
+ document.getElementById("tapCount").textContent=
+ "Little surprise "+messageIndex+" of "+messages.length+" ♡";
+ if(messageIndex===messages.length)messageIndex=0;
+}
+
+function revealSecret(){
+ document.getElementById("secretMessage").classList.remove("hidden");
+ celebrationEffects();
+ document.getElementById("secretMessage").scrollIntoView({
+  behavior:"smooth",block:"center"
+ });
+}
+</script>
+</body>
+</html>
